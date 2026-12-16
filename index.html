@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAOJUEN firefighting drone</title>
+<meta name="claude:search" content="A one-page product website for a smart firefighting drone shown at CES 2027. All-black tech look with thin glowing lines: a full-screen video of the drone at a high-rise fire in the hero, light studio panels for product shots, an animated zoom tour of the drone parts, a top-down product view, a drag-to-compare slider between normal and thermal footage of a house fire, forest and high-rise mission videos, booth details and a contact form. A dark tech product landing page or trade-show microsite.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050506;--bg2:#0c0d0f;--ink:#f2f0ed;--mut:#8d8a86;--fire:#ff5a24;--glow:rgba(255,90,36,.55);--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.02;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(36px,5.2vw,68px)}
+h2 .dim,h1 .dim{color:#5f5c58}
+a{color:inherit}
+.band{padding-block:clamp(80px,11vw,160px);padding-inline:max(5vw,16px);position:relative}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.lbl{font:400 12px "JetBrains Mono",monospace;color:var(--fire);letter-spacing:.04em;display:inline-flex;align-items:center;gap:10px}
+.lbl::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--fire);box-shadow:0 0 10px var(--fire)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--fire);background:var(--fire);color:#fff;cursor:pointer;font-size:15px;box-shadow:0 0 0 0 var(--glow);transition:box-shadow .3s,background .3s}
+.btn:hover{box-shadow:0 0 28px 2px var(--glow)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.22);color:var(--ink)}
+.btn.ghost:hover{border-color:#fff;box-shadow:none}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));border:1px solid var(--line);border-radius:18px}
+:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--fire);z-index:20;box-shadow:0 0 10px var(--fire)}
+nav{position:fixed;top:0;left:0;right:0;z-index:15;display:flex;align-items:center;gap:28px;min-height:68px;padding-inline:max(5vw,16px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(5,5,6,.72);backdrop-filter:blur(14px);border-color:var(--line)}
+.logo{font:600 19px "Space Grotesk",sans-serif;letter-spacing:.12em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:9px;height:9px;border-radius:50%;background:var(--fire);box-shadow:0 0 12px var(--fire)}
+.links{display:flex;gap:28px;margin-left:auto;font-size:14px}
+.links a{text-decoration:none;color:var(--mut);transition:color .2s}.links a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:860px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<div id="bar"></div>
+<nav id="nav">
+  <a class="logo" href="#top"><i></i>HAOJUEN</a>
+  <div class="links"><a href="#tech">Technology</a><a href="#thermal">Thermal</a><a href="#mission">Mission</a><a href="#why">Why us</a><a href="#booth">CES booth</a></div>
+  <a class="btn" href="#contact">Contact</a>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100svh;overflow:hidden;background:var(--bg);display:grid;align-items:center}
+.hv{position:absolute;inset:0;overflow:hidden}
+.hv video{width:100%;height:100%;object-fit:cover;display:block;will-change:transform}
+.hv::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,6,.92) 0%,rgba(5,5,6,.72) 35%,rgba(5,5,6,.1) 70%),linear-gradient(0deg,var(--bg) 0%,rgba(5,5,6,0) 35%),linear-gradient(180deg,rgba(5,5,6,.6) 0%,rgba(5,5,6,0) 20%)}
+.hero .wrap{width:100%;padding:120px max(5vw,16px) 140px;max-width:1340px;z-index:2}
+.hero h1{font-size:clamp(46px,7vw,104px);max-width:9.5ch}
+.hero h1 .g{background:linear-gradient(90deg,#fff 0%,#ffb18f 40%,var(--fire) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#b4b0aa;font-size:clamp(16px,1.4vw,18px);max-width:30em;margin:26px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .lbl{margin-bottom:26px}
+.feats{position:absolute;left:0;right:0;bottom:0;z-index:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding-inline:max(5vw,16px)}
+.feats div{padding:22px 0 26px;display:flex;align-items:center;gap:12px;color:#cfcbc5;font-size:15px}
+.feats div+div{border-left:1px solid var(--line);padding-left:24px}
+.feats i{width:7px;height:7px;border-radius:50%;background:var(--fire);box-shadow:0 0 10px var(--fire);flex:none}
+@media(max-width:820px){
+ .hero{min-height:92svh;align-items:end}
+ .hv video{object-position:68% 30%}
+ .hv::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(5,5,6,.75) 50%,rgba(5,5,6,.25) 100%)}
+ .hero .wrap{padding-top:140px;padding-bottom:40px}
+ .feats{position:relative;grid-template-columns:1fr}
+ .feats div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}
+}
+</style>
+<header class="hero" id="top">
+  <div class="hv"><video id="hv" autoplay muted loop playsinline poster="media/herohigh.jpg" aria-label="The HAOJUEN drone hovering beside a high-rise apartment window where a fire is burning"><source src="media/herohigh.mp4" type="video/mp4"></video></div>
+  <div class="wrap">
+    <span class="lbl">CES 2027 · Las Vegas · Booth #62501</span>
+    <h1>See through smoke. <span class="g">Strike the source.</span></h1>
+    <p>A smart firefighting drone combining thermal imaging, stable flight control and a precision launcher, built to reach high-rise fires and forest fires that ground crews can’t.</p>
+    <div class="cta"><a class="btn" href="#contact">Talk to our team</a><a class="btn ghost" href="#mission">Watch it work</a></div>
+  </div>
+  <div class="feats"><div><i></i>Thermal imaging</div><div><i></i>Smart flight control</div><div><i></i>Rapid suppression</div></div>
+</header>
+
+<style>
+#tech .top{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,48px)}
+#tech .top p{color:var(--mut);font-size:17px;max-width:28em;margin:22px 0 0}
+.stage{position:relative}
+.vp{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#ecebef;box-shadow:0 30px 80px -30px rgba(255,90,36,.25),0 0 0 1px rgba(255,255,255,.08)}
+.sc{position:absolute;inset:0;transform-origin:0 0;transition:transform 1.4s cubic-bezier(.65,0,.35,1)}
+.sc img{width:100%;height:100%;display:block}
+.hs{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--fire);border:2px solid #fff;box-shadow:0 0 0 0 rgba(255,90,36,.6);opacity:.45;transition:opacity .4s,transform .4s}
+.hs.on{opacity:1;transform:scale(1.15);animation:ping 1.6s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,90,36,.65)}100%{box-shadow:0 0 0 18px rgba(255,90,36,0)}}
+.info{position:absolute;right:3%;bottom:7%;width:min(34%,340px);padding:16px 18px;border-radius:14px;background:rgba(10,10,12,.86);backdrop-filter:blur(8px);color:#fff}
+.info small{font:400 11px "JetBrains Mono",monospace;color:var(--fire)}
+.info b{display:block;font:500 20px/1.2 "Space Grotesk",sans-serif;margin:6px 0 6px}
+.info p{margin:0;font-size:14px;line-height:1.5;color:#c9c5bf}
+.info .fade{animation:fin .6s ease}
+@keyframes fin{from{opacity:0;transform:translateY(6px)}}
+.dots{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+.dots button{width:26px;height:26px;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:16px;height:3px;border-radius:2px;background:rgba(255,255,255,.25);transition:background .3s,width .3s}
+.dots button[aria-current=true]::before{background:var(--fire);width:24px}
+@media(max-width:620px){.info{position:relative;right:auto;bottom:auto;width:auto;margin-top:12px;border:1px solid var(--line)}}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,88px)}
+.card{position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
+.card:hover{border-color:rgba(255,90,36,.5);transform:translateY(-4px)}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(255,90,36,.12),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card .m{aspect-ratio:16/10;background:#ecebef;border-bottom:1px solid var(--line)}
+.card .m video,.card .m img{width:100%;height:100%;object-fit:cover;display:block}
+.card .in{padding:24px 24px 26px}
+.card h3{font-size:26px;margin-bottom:14px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:9px 0;border-top:1px solid var(--line);color:#bdb9b3;font-size:15px}
+@media(max-width:900px){#tech .top{grid-template-columns:1fr}.cards{grid-template-columns:1fr}}
+</style>
+<section class="band" id="tech"><div class="wrap">
+  <div class="top">
+    <div><span class="lbl">The aircraft</span><h2 style="margin-top:18px">Three systems. <span class="dim">One mission.</span></h2><p>The camera finds the fire, the flight controller holds the aim, and the launcher delivers. Designed together, so every part works with the others.</p></div>
+    <div class="stage" id="tour">
+      <div class="vp"><div class="sc" id="sc"><img src="media/showcase.jpg" alt="The HAOJUEN firefighting drone in a white studio: four rotors, blue flight unit, antennas and a clear launcher tube holding a red suppression ball"><div id="hs"></div></div></div>
+      <div class="info" aria-live="polite"><div id="tinfo"></div><div class="dots" id="tdots"></div></div>
+    </div>
+  </div>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+#thermal{border-top:1px solid var(--line)}
+#thermal .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
+#thermal .head p{color:var(--mut);max-width:24em;margin:0}
+.cmp{position:relative;aspect-ratio:16/10;max-width:900px;margin-inline:auto;border-radius:18px;overflow:hidden;user-select:none;touch-action:pan-y;--x:50%;background:#000 url(media/house-v.jpg) center/cover;border:1px solid var(--line)}
+.cmp canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cmp video{position:absolute;width:2px;height:2px;opacity:0;pointer-events:none}
+.cmp .knob{position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:#fff;box-shadow:0 0 14px #fff;pointer-events:none}
+.cmp .knob::after{content:"";position:absolute;top:50%;left:50%;translate:-50% -50%;width:46px;height:46px;border-radius:50%;border:1px solid #fff;background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E") center/20px no-repeat;backdrop-filter:blur(6px)}
+.cmp .tg{position:absolute;top:16px;font:400 12px "JetBrains Mono",monospace;color:#fff;padding:5px 10px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);pointer-events:none}
+.cmp .l{left:16px}.cmp .r{right:16px;border-color:var(--fire);color:#ffc2ab}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.note{font-size:13px;color:#6b6864;margin:14px 0 0}
+@media(max-width:600px){.cmp{aspect-ratio:4/3}}
+</style>
+<section class="band" id="thermal"><div class="wrap">
+  <div class="head"><div><span class="lbl">Thermal imaging</span><h2 style="margin-top:18px">Smoke hides it.<br><span class="dim">Heat gives it away.</span></h2></div><p>Drag across the footage. Under the smoke, the normal camera sees almost nothing; the thermal view shows exactly where the roof is burning.</p></div>
+  <div class="cmp" id="cmp">
+    <video id="hsrc" muted loop playsinline preload="none" src="media/house.mp4"></video>
+    <canvas id="hcv" width="640" height="400" role="img" aria-label="Aerial footage of a residential fire. Left of the slider: normal camera with heavy smoke. Right of the slider: thermal view showing hotspots across the roof."></canvas>
+    <div class="knob"></div><span class="tg l">NORMAL</span><span class="tg r">THERMAL</span>
+    <input type="range" id="cmp-r" min="0" max="100" value="50" aria-label="Slide to compare normal camera and thermal view">
+  </div>
+  <p class="note" style="text-align:center">Aerial thermal and visible footage of a residential fire.</p>
+</div></section>
+
+<style>
+#mission{border-top:1px solid var(--line)}
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:999px;border:1px solid var(--line);background:var(--bg2)}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:transparent;color:var(--mut);font:500 14px Inter,sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.tabs button[aria-selected=true]{background:#fff;color:#000}
+.screen{position:relative;aspect-ratio:21/9;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.screen video{width:100%;height:100%;object-fit:cover;display:block}
+.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,5,6,.7),transparent 40%);pointer-events:none}
+.screen .cap{position:absolute;left:22px;bottom:18px;z-index:1;font:400 12px "JetBrains Mono",monospace;color:#fff;display:flex;align-items:center;gap:8px}
+.screen .cap::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--fire);box-shadow:0 0 10px var(--fire);animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:.2}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px;position:relative}
+.step{padding:24px 22px 0 0;position:relative;border-top:1px solid var(--line)}
+.step::before{content:"";position:absolute;top:-1px;left:0;height:1px;width:0;background:var(--fire);box-shadow:0 0 10px var(--fire);transition:width .8s}
+.step::after{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:#333;transition:background .3s,box-shadow .3s}
+.step.on::before{width:100%}.step.on::after{background:var(--fire);box-shadow:0 0 10px var(--fire)}
+.step b{display:block;font:500 21px "Space Grotesk",sans-serif;margin-bottom:6px;letter-spacing:-.01em}
+.step span{color:var(--mut);font-size:15px}
+.desc{margin:32px 0 0;color:#b4b0aa;max-width:46em;font-size:17px}
+@media(max-width:820px){.screen{aspect-ratio:16/9}.flow{grid-template-columns:1fr 1fr;row-gap:28px}}
+@media(max-width:480px){.flow{grid-template-columns:1fr}}
+</style>
+<section class="band" id="mission"><div class="wrap">
+  <div class="mhead"><div><span class="lbl">Mission</span><h2 style="margin-top:18px">From alarm <span class="dim">to impact.</span></h2></div>
+    <div class="tabs" role="tablist"><button id="t-forest" role="tab" aria-selected="true" data-k="forest">Forest fire</button><button id="t-high" role="tab" aria-selected="false" data-k="high">High-rise fire</button></div>
+  </div>
+  <div class="screen"><video id="mv" autoplay muted loop playsinline poster="media/forest.jpg"><source id="ms" src="media/forest.mp4" type="video/mp4"></video><div class="cap" id="mcap"></div></div>
+  <div class="flow" id="flow"></div>
+  <p class="desc" id="desc"></p>
+</div></section>
+
+<style>
+#why{border-top:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.why .glass{padding:30px 28px 32px;position:relative;overflow:hidden}
+.why .glass::after{content:"";position:absolute;left:28px;right:28px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--fire),transparent);opacity:.8}
+.why h3{font-size:28px;margin-bottom:14px}
+.why p{margin:0;color:var(--mut)}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+</style>
+<section class="band" id="why"><div class="wrap">
+  <span class="lbl">Why HAOJUEN</span>
+  <h2 style="margin-top:18px">Built in-house, <span class="dim">built for you.</span></h2>
+  <div class="why">
+    <div class="glass"><h3>Integrated solutions</h3><p>Airframe, thermal sensing, flight control and payload are designed together as one system, not assembled from parts that were never meant to meet.</p></div>
+    <div class="glass"><h3>Rapid manufacturing</h3><p>In-house production takes us from design change to working hardware quickly, shortening development and delivery.</p></div>
+    <div class="glass"><h3>Custom-built</h3><p>Payload, sensors and airframe can be tailored to each fire department, forestry agency or industrial site we work with.</p></div>
+  </div>
+</div></section>
+
+<style>
+#booth{border-top:1px solid var(--line);overflow:hidden}
+#booth .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.bnum{font:500 clamp(80px,13vw,180px)/.9 "Space Grotesk",sans-serif;letter-spacing:-.05em;margin:18px 0 26px;background:linear-gradient(180deg,#fff 30%,#5f5c58);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bnum span{color:var(--fire);-webkit-text-fill-color:var(--fire);text-shadow:0 0 30px var(--glow)}
+#booth dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin:0;font-size:16px}
+#booth dt,#booth dd{padding:12px 0;border-top:1px solid var(--line);margin:0}
+#booth dt{color:var(--mut);padding-right:28px}
+#booth .vid{position:relative;aspect-ratio:16/10;border-radius:24px;overflow:hidden;background:#ecebef;box-shadow:0 30px 80px -30px rgba(255,90,36,.25),0 0 0 1px rgba(255,255,255,.08)}
+#booth video{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){#booth .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band" id="booth"><div class="wrap">
+  <div><span class="lbl">Meet us at CES 2027</span>
+    <div class="bnum"><span>#</span>62501</div>
+    <dl><dt>Pavilion</dt><dd>TTA · Taiwan Tech Arena</dd><dt>Hall</dt><dd>Hall G, The Venetian Expo</dd><dt>City</dt><dd>Las Vegas, Nevada</dd></dl>
+  </div>
+  <div class="vid"><video autoplay muted loop playsinline poster="media/takeoff.jpg" aria-label="The drone lifting off"><source src="media/takeoff.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<style>
+#contact{border-top:1px solid var(--line)}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(24px,5vw,72px)}
+#contact .lead p{color:var(--mut);margin:20px 0 0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:28px}
+label{display:grid;gap:6px;font-size:13px;color:var(--mut)}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:12px 14px;min-height:50px;width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--fire);box-shadow:0 0 0 3px rgba(255,90,36,.2)}
+textarea{min-height:120px;resize:vertical}
+.ok{grid-column:1/-1;border-radius:10px;padding:14px 16px;display:none;background:rgba(80,160,90,.12);border:1px solid rgba(80,160,90,.4)}
+.small{font-size:13px;color:#6b6864;grid-column:1/-1;margin:0}
+@media(max-width:820px){#contact .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr;padding:20px}}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:#6b6864;font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div class="lead"><span class="lbl">Contact</span><h2 style="margin-top:18px">Let’s talk.</h2><p>Fire departments, forestry agencies, distributors and integration partners: leave your details and our team will follow up after the show.</p><p>Email: sales@example.com</p></div>
+  <form id="f" class="glass" novalidate>
+    <label>Name<input id="f-name" required autocomplete="name"></label>
+    <label>Company / organization<input id="f-org" autocomplete="organization"></label>
+    <label>Email<input id="f-email" type="email" required autocomplete="email"></label>
+    <label>I am a…<select id="f-role"><option>Fire department / rescue</option><option>Forestry / government agency</option><option>Distributor / reseller</option><option>Integration partner</option><option>Media</option><option>Other</option></select></label>
+    <label class="full">Message<textarea id="f-msg" placeholder="What would you like to know?"></textarea></label>
+    <div class="full"><button class="btn" type="submit">Send message</button></div>
+    <div class="ok" id="ok" role="status"></div>
+    <p class="small">Draft site: the email address is a placeholder and this form is not yet connected to an inbox.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>© 2027 HAOJUEN Technology Co., Ltd. (皓準科技股份有限公司)</span><span>Product in development; features and design may change.</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cards=[
+ {t:'Thermal imaging',m:'<img src="media/housethermal.jpg" alt="Thermal view of a burning house roof, with hotspots in red" loading="lazy">',p:['See through thick smoke','Pinpoint hidden fires','Real-time hotspot tracking']},
+ {t:'Smart flight control',m:'<video autoplay muted loop playsinline preload="metadata" poster="media/hover.jpg" aria-label="The drone holding a steady hover"><source src="media/hover.mp4" type="video/mp4"></video>',p:['Stable in wind and updrafts','Auto-aiming at the target','Precise hovering']},
+ {t:'Rapid suppression',m:'<video autoplay muted loop playsinline preload="metadata" poster="media/launcher.jpg" aria-label="Close-up of the launcher loaded with a red suppression ball"><source src="media/launcher.mp4" type="video/mp4"></video>',p:['Precise payload launch','Direct hit on the fire source','Less waste, faster response']}
+];
+$('cards').innerHTML=cards.map(c=>`<article class="card glass"><div class="m">${c.m}</div><div class="in"><h3>${c.t}</h3><ul>${c.p.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+
+
+const cmp=$('cmp'),rg=$('cmp-r'),hv2=$('hsrc'),cv=$('hcv'),cx=cv.getContext('2d');let sx=.5,touched=false,t0=performance.now();
+rg.addEventListener('input',()=>{touched=true;sx=rg.value/100;cmp.style.setProperty('--x',rg.value+'%')});
+const draw=t=>{
+ if(!touched&&!still){sx=.5+.32*Math.sin((t-t0)/1400);cmp.style.setProperty('--x',(sx*100)+'%');rg.value=sx*100}
+ if(hv2.readyState>=2){const r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2),W=Math.round(r.width*dpr),H=Math.round(r.height*dpr);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+  const ar=W/H,sh=Math.min(400,640/ar),sw=sh*ar,sxo=(640-sw)/2,sy=56+(400-sh)/2;
+  cx.imageSmoothingEnabled=true;cx.imageSmoothingQuality='high';
+  cx.drawImage(hv2,640+sxo,sy,sw,sh,0,0,W,H);
+  const cut=Math.round(W*sx);cx.save();cx.beginPath();cx.rect(cut,0,W-cut,H);cx.clip();cx.drawImage(hv2,sxo,sy,sw,sh,0,0,W,H);cx.restore()}
+ requestAnimationFrame(draw)};
+requestAnimationFrame(draw);
+const hio=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting)hv2.play().catch(()=>{});else hv2.pause()}},{rootMargin:'300px'});hio.observe(cmp);
+
+
+const tour=[
+ {x:30,y:50,s:1,k:'OVERVIEW',t:'One integrated airframe',d:'Sensing, flight control and suppression designed together as a single system.'},
+ {x:17.5,y:60,s:2.1,k:'LAUNCHER',t:'Precision launcher',d:'Fires the suppression ball straight at the fire source, so less agent is wasted.'},
+ {x:25,y:58.5,s:2.1,k:'PAYLOAD',t:'Suppression ball',d:'Loaded under the body and released over the target for a direct hit.'},
+ {x:29.5,y:40.5,s:2,k:'FLIGHT CONTROL',t:'Flight control unit',d:'Keeps the drone stable in wind and updrafts and holds the aim on target.'},
+ {x:9,y:39,s:2.2,k:'PROPULSION',t:'Quad-rotor propulsion',d:'Four rotors for precise hovering close to a fire.'},
+ {x:27.7,y:30,f:40,s:2,k:'DATA LINK',t:'Antennas',d:'Keep the drone connected to the operator during the mission.'}
+];
+const sc=$('sc'),tinfo=$('tinfo'),tdots=$('tdots');let ti=0,tt,paused=false;
+$('hs').innerHTML=tour.slice(1).map((p,i)=>`<span class="hs" data-i="${i+1}" style="left:${p.x}%;top:${p.y}%"></span>`).join('');
+tdots.innerHTML=tour.map((p,i)=>`<button type="button" aria-label="${p.t}" data-i="${i}"></button>`).join('');
+const go=i=>{ti=i;const p=tour[i],cx=i?34:42,cy=52;let tx=cx-p.x*p.s,ty=cy-(p.f??p.y)*p.s;tx=Math.min(0,Math.max((1-p.s)*100,tx));ty=Math.min(0,Math.max((1-p.s)*100,ty));
+ sc.style.transform=`translate(${tx}%,${ty}%) scale(${p.s})`;
+ tinfo.innerHTML=`<div class="fade"><small>${p.k}</small><b>${p.t}</b><p>${p.d}</p></div>`;
+ document.querySelectorAll('.hs').forEach(h=>h.classList.toggle('on',+h.dataset.i===i||i===0));
+ tdots.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===i))};
+const next=()=>{if(!paused)go((ti+1)%tour.length)};
+tdots.addEventListener('click',e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);clearInterval(tt);tt=setInterval(next,4200)}});
+const tourEl=$('tour');tourEl.addEventListener('pointerenter',()=>paused=true);tourEl.addEventListener('pointerleave',()=>paused=false);
+go(0);if(!still)tt=setInterval(next,4200);
+
+const flows={
+ forest:{v:'media/forest',cap:'FOREST FIRE',s:[['Fire reported','Alert comes in from a lookout, patrol or the public.'],['Rapid dispatch','Launch from the nearest point; no road or trail needed.'],['Find the heat','Thermal camera locates hotspots under canopy and smoke.'],['Strike the source','The launcher hits the fire before it can spread.']],
+  d:'Terrain is no obstacle. The drone flies over ridges, valleys and dense forest that slow ground crews down, so the first response reaches the fire while it is still small.'},
+ high:{v:'media/highrise',cap:'HIGH-RISE FIRE',s:[['Fire reported','Alarm on an upper floor beyond ladder reach.'],['Rapid dispatch','Airborne in minutes, climbing straight up the façade.'],['Find the heat','Thermal view through smoke shows which window is burning.'],['Strike the source','Suppressant is launched directly into the fire zone.']],
+  d:'Above the reach of aerial ladders, the drone gives crews eyes on the fire floor and a way to hit it from outside while teams work their way up inside.'}
+};
+const tabs=[...document.querySelectorAll('.tabs button')],mv=$('mv');let timer;
+const show=k=>{const f=flows[k];
+ $('flow').innerHTML=f.s.map(x=>`<div class="step"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+ $('desc').textContent=f.d;$('mcap').textContent=f.cap;
+ if(!mv.currentSrc.includes(f.v)){mv.poster=f.v+'.jpg';$('ms').src=f.v+'.mp4';mv.load();mv.play().catch(()=>{})}
+ tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ const st=[...document.querySelectorAll('.step')];let i=1;clearInterval(timer);st[0].classList.add('on');
+ timer=setInterval(()=>{i=i>=st.length?1:i+1;st.forEach((s,j)=>s.classList.toggle('on',j<i))},1300);
+};
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));show('forest');
+
+const nav=$('nav'),bar=$('bar'),dv=$('hv'),wide=matchMedia('(min-width:821px)');
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ bar.style.width=(h>0?y/h*100:0)+'%';nav.classList.toggle('solid',y>30);
+ if(!still&&y<innerHeight)dv.style.transform=`translateY(${y*0.2}px) scale(${1+y/innerHeight*.06})`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const form=$('f'),ok=$('ok');
+form.addEventListener('submit',e=>{e.preventDefault();const n=$('f-name').value.trim(),m=$('f-email').value.trim();ok.style.display='block';
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)){ok.style.background='rgba(255,90,36,.1)';ok.style.borderColor='rgba(255,90,36,.4)';ok.textContent='Please enter your name and a valid email.';return}
+ ok.style.background='';ok.style.borderColor='';ok.textContent='Thanks, '+n+'. Our team will be in touch after CES.';form.reset()});
+}
+</script>
+</body>
+</html>
